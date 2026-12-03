@@ -1,0 +1,49 @@
+{
+  "name": "@varizet/node",
+  "version": "0.1.0",
+  "description": "Varizet (واریزت) Node.js SDK: the public /v1 API (orders, webhook endpoints, sandbox) and webhook signature verification.",
+  "license": "MIT",
+  "homepage": "https://github.com/Varizet/varizet-nodejs#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Varizet/varizet-nodejs.git"
+  },
+  "keywords": [
+    "varizet",
+    "payment",
+    "card-to-card",
+    "iran",
+    "webhook"
+  ],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "dev": "tsc -p tsconfig.build.json --watch --preserveWatchOutput",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "clean": "rm -rf dist coverage",
+    "prepare": "npm run build"
+  },
+  "dependencies": {
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "~5.9.3",
+    "vitest": "^3.2.7"
+  }
+}
